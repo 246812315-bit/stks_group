@@ -1,0 +1,24 @@
+# Visual Studio 缓存
+.vs/
+*.user
+*.suo
+# 编译产物
+bin/
+obj/
+*.exe
+*.dll
+# 临时文件
+*.log
+*.zip
+# 编译产物
+x64/
+Debug/
+Release/
+*.lib
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.idb
+*.ipch
+*.sdf
